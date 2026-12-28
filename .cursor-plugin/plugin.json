@@ -1,0 +1,46 @@
+{
+  "name": "athenous",
+  "displayName": "Athenous",
+  "version": "1.0.0",
+  "description": "Marketing skills for agencies and small teams: strategy, SEO, social posts, ads and competitor research. They work from what you paste. Connect Athenous to also read your workspace and save drafts you approve.",
+  "author": {
+    "name": "Athenous"
+  },
+  "homepage": "https://athenous.io/integrations/mcp/cursor/",
+  "repository": "https://github.com/Athenous/cursor-skills",
+  "license": "CC-BY-4.0",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "marketing",
+    "social-media",
+    "content-calendar",
+    "seo",
+    "paid-ads",
+    "agency",
+    "analytics"
+  ],
+  "skills": [
+    "./athenous-marketing-strategist",
+    "./athenous-seo-strategist",
+    "./athenous-social-media-manager",
+    "./athenous-ads-strategist",
+    "./athenous-agency-growth",
+    "./athenous-spy",
+    "./skills/athenous-weekly-plan",
+    "./skills/athenous-launch-kit",
+    "./skills/athenous-performance-recap",
+    "./skills/athenous-campaign-check",
+    "./skills/athenous-spy-workspace",
+    "./skills/athenous-competitor-research",
+    "./skills/athenous-ad-intelligence",
+    "./skills/athenous-creative-analysis",
+    "./skills/athenous-social-media-spy",
+    "./skills/athenous-landing-page-analyst",
+    "./skills/athenous-competitor-monitoring",
+    "./skills/athenous-campaign-strategist",
+    "./skills/athenous-agency-intelligence-report",
+    "./skills/athenous-market-research",
+    "./skills/athenous-campaign-opportunity"
+  ],
+  "mcpServers": "./mcp.json"
+}
