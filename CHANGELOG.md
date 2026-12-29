@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 — 2026-12-29
+
+- On the Free plan, connected requests no longer use AI credits. The limit is 50 requests a day.
+
 ## 1.0.2 — 2026-12-29
 
 - Weekly plan: uses saved content plans, finds the days with nothing scheduled, and suggests times from the workspace's own results when there are enough posts.
