@@ -1,6 +1,6 @@
 # Athenous for Cursor
 
-Marketing skills for agencies and small teams: plan a strategy, draft posts, research competitors and review campaigns. They work from what you paste. Connect an Athenous account and Cursor can also read your workspace and save drafts you approve.
+Marketing skills for agencies and small teams: plan a strategy, draft posts, research competitors and review campaigns. They work from what you paste. Connecting Athenous is optional and can read the chosen workspace and save drafts you approve.
 
 ## What you can ask
 
@@ -55,12 +55,12 @@ Every plan can connect. Free allows 50 requests a day. Without an account, every
 ## What it can read, save and publish
 
 - **Reads:** posts, campaigns, connected accounts, synced results, brand voice and saved Spy research in the workspace you choose. If you allow it, inbox messages too.
-- **Saves, after you approve a preview:** post drafts, edits to a draft, brand voice, inbox notes, Spy analyses, watchlists, reports and briefs. Agency, API and Enterprise plans can also save campaign drafts.
+- **Saves, after you approve a preview:** post drafts, edits to a draft, weekly content plans, brand voice, inbox notes, Spy analyses, watchlists, reports and briefs. Some plans can also save campaign drafts and automation rules. A rule is always saved switched off, and a person turns it on in Athenous.
 - **Fetches:** when you ask for a page analysis, the Athenous server reads that public address.
 - **Publishes one thing only:** on Agency, API and Enterprise plans, the connector has a tool that publishes a Meta campaign, which can start ad spend. It works only after a person approves that exact campaign and allows publishing in Athenous. No skill in this plugin uses it.
 - **Cannot:** publish or delete a post, reply to a message, change a live budget, pay, or change who has access.
 
-The skills never invent spend, ROAS, rankings or customer quotes. A missing number is reported as missing.
+The skills never invent spend, ROAS, rankings or customer quotes. A missing number is reported as missing. The tool-by-tool list is in [TOOLS.md](TOOLS.md).
 
 ## Privacy
 
