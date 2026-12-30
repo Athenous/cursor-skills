@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4 — 2026-12-31
+
+- Listing copy stays skills-first: skills work from what you paste, and connecting Athenous is optional.
+- Connecting can save weekly plans, campaign drafts and automation rules that stay switched off. A person turns a rule on in Athenous.
+- Added the tool-by-tool list in `TOOLS.md`.
+
 ## 1.0.3 — 2026-12-29
 
 - On the Free plan, connected requests no longer use AI credits. The limit is 50 requests a day.
