@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- When a finished post is meant for several networks, the skills can offer once to prepare a version for each connected network. They reuse the text already written and save one draft with a caption for each network, after the user approves the preview. Nothing is published.
+
 ## 1.0.4 — 2026-12-31
 
 - Listing copy stays skills-first: skills work from what you paste, and connecting Athenous is optional.
